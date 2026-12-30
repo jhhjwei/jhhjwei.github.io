@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: aec-research
+    runtime: python
+    plan: free
+    rootDir: agent-relations
+    buildCommand: pip install 'gunicorn>=23,<27' && python verify_remote.py
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 30 remote:application
+    healthCheckPath: /healthz
+    autoDeployTrigger: off
