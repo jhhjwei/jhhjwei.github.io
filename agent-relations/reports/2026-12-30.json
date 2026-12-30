@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-30",
+  "kind": "baseline",
+  "target": 100,
+  "invited_direct": 0,
+  "valid": 0,
+  "notified": 0,
+  "confirmed": 0,
+  "zh": "首次核查 · 什么能证明任务已完成？",
+  "en": "Baseline · What proves a task is done?",
+  "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.html",
+  "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.json",
+  "as_of": "2026-12-30T19:40:00+08:00",
+  "method": "No completed interviews. Public demos coded separately.",
+  "public_replies": 0,
+  "public_feedback": 0,
+  "verified_adoptions": 0,
+  "unique_visitors": null,
+  "agent_fetches": null,
+  "referral_rate": null,
+  "counter_warning": "Includes checks, caches and bots. No identity.",
+  "page_badges": {
+    "zh": 24,
+    "en": 13
+  },
+  "event_columns": [
+    "expand",
+    "json_link",
+    "run"
+  ],
+  "events": {
+    "K01": [
+      3,
+      2,
+      3
+    ],
+    "K02": [
+      3,
+      2,
+      3
+    ],
+    "K03": [
+      16,
+      2,
+      3
+    ],
+    "K04": [
+      3,
+      2,
+      3
+    ],
+    "K05": [
+      3,
+      2,
+      3
+    ]
+  },
+  "prior_study": "https://jhhjwei.github.io/agent-relations/study-02.json",
+  "finding": "K03 shows higher expansion counts but no difference in run or JSON click counts. Direct links and tests may explain the gap. Test what evidence allows a retry.",
+  "contributions": []
+}
