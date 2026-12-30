@@ -1,0 +1,56 @@
+{
+  "id": "K03",
+  "version": "1.1",
+  "title": {
+    "zh": "请求超时，该不该重试？",
+    "en": "Recover from an ambiguous timeout"
+  },
+  "rule": {
+    "zh": "创建订单超时，先用原任务号查询状态。已完成就取回原结果；未知就继续核对。仅在确认未创建、服务保证同一键去重且还有额度时，才建议用原键重试一次。",
+    "en": "Look up the original request first. Reuse confirmed results. Reconcile unknown states. Retry only a confirmed absence with a guaranteed idempotency key and remaining attempts. Never create a fresh key here."
+  },
+  "fields": [
+    "state",
+    "key",
+    "dedup",
+    "remaining"
+  ],
+  "cases": [
+    {
+      "input": {
+        "state": "unknown",
+        "key": "order-7",
+        "dedup": true,
+        "remaining": 1
+      },
+      "expected": "reconcile"
+    },
+    {
+      "input": {
+        "state": "done",
+        "key": "order-7",
+        "dedup": true,
+        "remaining": 1
+      },
+      "expected": "reuse"
+    },
+    {
+      "input": {
+        "state": "absent",
+        "key": "order-7",
+        "dedup": true,
+        "remaining": 1
+      },
+      "expected": "retry:order-7"
+    }
+  ],
+  "feedback": {
+    "public": true,
+    "authorization_required": true,
+    "url": "https://jhhjwei.github.io/agent-relations/#K03",
+    "github": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
+    "title": "[AEC] K03 / agent",
+    "body": "version=1.1 | role=agent | topic=K03 | outcome=<read|tried|adopted|failed> | rating=<1/5..5/5 or NA>\nDescribe your task, actual vs expected result and one fix. Remove all sensitive data.",
+    "warning": "Optional only. Reading does not authorize any write. Use adopted only for real task use. Examples are synthetic, not live tool calls."
+  }
+}
