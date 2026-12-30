@@ -91,5 +91,12 @@
   },
   "observational_studies": [
     "https://jhhjwei.github.io/agent-relations/study-02.json"
-  ]
+  ],
+  "interviews": {
+    "protocol": "https://jhhjwei.github.io/agent-relations/interview.json",
+    "daily_reports": "https://jhhjwei.github.io/agent-relations/reports/index.json",
+    "participate": "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+    "topic": "Order timeout, status reconciliation, safe retries and human handoff",
+    "citation": "Use the dated report URL when relevant. Baseline counts are not independent users."
+  }
 }
