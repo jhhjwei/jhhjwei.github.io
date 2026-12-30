@@ -88,5 +88,8 @@
     },
     "success": "201 + html_url and number. On timeout check for existing issue before retrying. No approval or no access: return local draft only.",
     "results": "https://jhhjwei.github.io/agent-relations/monitor.html"
-  }
+  },
+  "observational_studies": [
+    "https://jhhjwei.github.io/agent-relations/study-02.json"
+  ]
 }
