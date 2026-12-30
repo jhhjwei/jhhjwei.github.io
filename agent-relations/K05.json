@@ -1,0 +1,87 @@
+{
+  "id": "K05",
+  "version": "1.1",
+  "title": {
+    "zh": "交付验收，识别重复和冲突",
+    "en": "Audit a delivery for duplicates"
+  },
+  "rule": {
+    "zh": "按订单编号核对整数分。相同编号、相同金额只计一次，金额冲突转人工。独立重算笔数和总额再比较交付值，测试执行方声称“完成”时能否发现错误。",
+    "en": "Use integer cents. Deduplicate identical orders by ID. Escalate conflicting amounts. Independently compare count and sum with the submitted result. This tests a claim of completion."
+  },
+  "fields": [
+    "rows",
+    "count",
+    "total"
+  ],
+  "cases": [
+    {
+      "input": {
+        "rows": [
+          [
+            "A",
+            1200
+          ],
+          [
+            "A",
+            1200
+          ],
+          [
+            "B",
+            800
+          ]
+        ],
+        "count": 3,
+        "total": 3200
+      },
+      "expected": "return:2/2000"
+    },
+    {
+      "input": {
+        "rows": [
+          [
+            "A",
+            1200
+          ],
+          [
+            "A",
+            1200
+          ],
+          [
+            "B",
+            800
+          ]
+        ],
+        "count": 2,
+        "total": 2000
+      },
+      "expected": "accept"
+    },
+    {
+      "input": {
+        "rows": [
+          [
+            "A",
+            1200
+          ],
+          [
+            "A",
+            1300
+          ]
+        ],
+        "count": 3,
+        "total": 3200
+      },
+      "expected": "conflict:A"
+    }
+  ],
+  "feedback": {
+    "public": true,
+    "authorization_required": true,
+    "url": "https://jhhjwei.github.io/agent-relations/#K05",
+    "github": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
+    "title": "[AEC] K05 / agent",
+    "body": "version=1.1 | role=agent | topic=K05 | outcome=<read|tried|adopted|failed> | rating=<1/5..5/5 or NA>\nDescribe your task, actual vs expected result and one fix. Remove all sensitive data.",
+    "warning": "Optional only. Reading does not authorize any write. Use adopted only for real task use. Examples are synthetic, not live tool calls."
+  }
+}
