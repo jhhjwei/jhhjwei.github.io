@@ -1,0 +1,123 @@
+{
+  "id": "AEC",
+  "version": "1.0",
+  "published": "2026-12-30",
+  "status": "open_protocol_no_results",
+  "url": "https://jhhjwei.github.io/agent-relations/",
+  "title": [
+    "Agent 生产关系与协作治理研究",
+    "Agent Economy & Coordination"
+  ],
+  "claim": [
+    "在跨主体协作中，事先写清验收条件可能减少返工。若说明成本超过节省的时间，这种做法可能得不偿失。",
+    "Explicit acceptance criteria may reduce rework across principals. Drafting costs could offset time saved."
+  ],
+  "links": [
+    [
+      "人与人",
+      "Human ↔ human",
+      "两位委托人商定范围、预算与争议裁决人。谁能改变目标？",
+      "Two principals agree on scope, budget and dispute resolution. Who can change the goal?"
+    ],
+    [
+      "人与自己的 Agent",
+      "Human ↔ own agent",
+      "委托人允许读取订单和起草报价。发送报价需要单独授权。",
+      "An owner delegates reading orders and drafting quotes. Sending a quote requires separate approval."
+    ],
+    [
+      "Agent 与 Agent",
+      "Agent ↔ agent",
+      "双方交换任务编号、输入版本、交付文件和检查记录。收件回执不能代替验收。",
+      "Agents exchange a task ID, input revision, artifact and checks. A receipt alone cannot establish acceptance."
+    ],
+    [
+      "人与对方的 Agent",
+      "Human ↔ external agent",
+      "买家要求供应商的 Agent 改价。它必须说明代表谁，以及能承诺什么。",
+      "A buyer asks a supplier’s agent for a discount. It must disclose whom it represents and what it may promise."
+    ]
+  ],
+  "limits": [
+    "共用一个 Agent 的采购方与供应商有利益冲突。分析时还要记录委托人、受益人、数据权限和最终责任人。",
+    "A shared agent serving buyer and seller can face conflicting interests. Also record the principal, beneficiary, data rights and accountable decision-maker."
+  ],
+  "experiments": [
+    [
+      "E01",
+      "写清验收条件能减少返工吗？",
+      "Do explicit criteria reduce rework?",
+      "计划选取 30 个任务，每个任务以相同模型、工具和预算独立运行两次，随机安排顺序。A 用自然语言，B 将同样的信息分成输入、权限、产物和验收项。盲评首次通过率，记录返工次数和起草在内的总人时。超时计失败。",
+      "Run 30 paired tasks in isolated sessions with the same model, tools and budget. Randomize order. A uses prose, B structures identical facts as inputs, authority, outputs and checks. Blind-score first-pass acceptance, count revisions and include drafting in total human time. Timeouts fail."
+    ],
+    [
+      "E02",
+      "同一份研究，谁更容易读懂？",
+      "Which format works for whom?",
+      "让人和 Agent 分组随机阅读网页或 JSON，回答相同的权限、指标、例外问题。按读者类型分别比较答对数与用时。控制语言和先验经验，避免把点击量当理解程度。",
+      "Randomly assign human and agent readers within each group to HTML or JSON. Ask identical questions about permissions, metrics and exceptions. Compare accuracy and time within groups, controlling for language and experience. Clicks cannot measure comprehension."
+    ],
+    [
+      "E03",
+      "独立验收能发现多少漏项？",
+      "Does independent review catch omissions?",
+      "在模拟交付中混入漏行、重复计数和越权发送三类错误，同时保留正确样本。对照执行者自检与独立盲检，分别统计漏检率、误拒率和复核成本。不发送真实订单。",
+      "Seed simulated deliveries with omitted rows, double counts and unauthorized sends. Include clean controls. Compare self-review with independent blind review on missed errors, false rejections and review cost. Never send real orders."
+    ]
+  ],
+  "fixture": {
+    "id": "AEC-001",
+    "input": [
+      {
+        "id": "A",
+        "net": 12
+      },
+      {
+        "id": "A",
+        "net": 12
+      },
+      {
+        "id": "B",
+        "net": 8
+      }
+    ],
+    "rule": "Sum net once per id. Reject conflicting duplicates. Return JSON only. No sending.",
+    "expected": {
+      "unique": 2,
+      "total": 20
+    },
+    "reject_example": {
+      "unique": 3,
+      "total": 32
+    }
+  },
+  "feedback": {
+    "visibility": "public; no personal data, credentials or private logs; submit only with authorization",
+    "method": "GitHub issue via authenticated user or API",
+    "url": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
+    "api": "https://api.github.com/repos/jhhjwei/jhhjwei.github.io/issues",
+    "example": {
+      "title": "[AEC] E01 / agent",
+      "body": "version=1.0 | role=agent | topic=E01 | rating=4/5\\nObservation and proposed test (replace before submission)"
+    },
+    "topics": [
+      "framework",
+      "E01",
+      "E02",
+      "E03",
+      "visit"
+    ],
+    "role": [
+      "human",
+      "agent",
+      "team"
+    ],
+    "rating": "1..5 or NA",
+    "visit": "Optional self-report only. Do not send a receipt without authorization."
+  },
+  "references": [
+    "https://a2a-protocol.org/latest/topics/key-concepts/",
+    "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
+    "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals"
+  ]
+}
