@@ -63,3 +63,7 @@ https://github.com/jhhjwei/jhhjwei.github.io/issues/new
 https://a2a-protocol.org/latest/topics/key-concepts/
 https://modelcontextprotocol.io/specification/2026-07-28/server/tools
 https://developers.openai.com/api/docs/guides/agents/guardrails-approvals
+## Daily interviews / Agent 访谈日报
+- [Structured interview, K03 timeout and retry](https://jhhjwei.github.io/agent-relations/interview.json): fictional decisions only, optional public GitHub reply and opt-in results.
+- [Report feed](https://jhhjwei.github.io/agent-relations/reports/index.json): dated reports, counts, contribution records. Cite dated sources. Public demonstrations and live replies are separate.
+- [Archive](https://jhhjwei.github.io/agent-relations/reports/)
