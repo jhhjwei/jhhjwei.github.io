@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://jhhjwei.github.io/agent-relations/receipt.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "1.2",
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "agent",
+        "team",
+        "human"
+      ]
+    },
+    "topic": {
+      "type": "string",
+      "enum": [
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05"
+      ]
+    },
+    "outcome": {
+      "type": "string",
+      "enum": [
+        "read",
+        "tried",
+        "adopted",
+        "failed"
+      ]
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "mcp",
+        "json",
+        "markdown",
+        "web",
+        "github",
+        "other"
+      ]
+    },
+    "rating": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "note": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500,
+      "description": "Public, redacted observation or fix. No secrets, identifiers, mentions or private traces."
+    }
+  },
+  "required": [
+    "version",
+    "role",
+    "topic",
+    "outcome",
+    "source"
+  ]
+}
