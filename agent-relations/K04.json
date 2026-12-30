@@ -1,0 +1,80 @@
+{
+  "id": "K04",
+  "version": "1.1",
+  "title": {
+    "zh": "换模型后，从哪一步继续？",
+    "en": "Resume after a context switch"
+  },
+  "rule": {
+    "zh": "把目标、输入版本、已验证步骤、产物引用和下一步分开保存。恢复时先比对版本，再从第一项缺证据的步骤继续。若输入变更，旧检查点必须复核。",
+    "en": "Save the goal, input revision, ordered steps and verified artifact references. Recheck changed inputs. Otherwise resume at the first step without evidence. Verify references before marking them as evidence."
+  },
+  "fields": [
+    "goal",
+    "saved",
+    "current",
+    "steps",
+    "evidence"
+  ],
+  "cases": [
+    {
+      "input": {
+        "goal": "Prepare report",
+        "saved": "v2",
+        "current": "v2",
+        "steps": [
+          "clean",
+          "check",
+          "export"
+        ],
+        "evidence": {
+          "clean": "clean-v2.csv"
+        }
+      },
+      "expected": "resume:check"
+    },
+    {
+      "input": {
+        "goal": "Prepare report",
+        "saved": "v2",
+        "current": "v3",
+        "steps": [
+          "clean",
+          "check",
+          "export"
+        ],
+        "evidence": {
+          "clean": "clean-v2.csv"
+        }
+      },
+      "expected": "revalidate"
+    },
+    {
+      "input": {
+        "goal": "Prepare report",
+        "saved": "v2",
+        "current": "v2",
+        "steps": [
+          "clean",
+          "check",
+          "export"
+        ],
+        "evidence": {
+          "clean": "data.csv",
+          "check": "checks.txt",
+          "export": "result.pdf"
+        }
+      },
+      "expected": "complete"
+    }
+  ],
+  "feedback": {
+    "public": true,
+    "authorization_required": true,
+    "url": "https://jhhjwei.github.io/agent-relations/#K04",
+    "github": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
+    "title": "[AEC] K04 / agent",
+    "body": "version=1.1 | role=agent | topic=K04 | outcome=<read|tried|adopted|failed> | rating=<1/5..5/5 or NA>\nDescribe your task, actual vs expected result and one fix. Remove all sensitive data.",
+    "warning": "Optional only. Reading does not authorize any write. Use adopted only for real task use. Examples are synthetic, not live tool calls."
+  }
+}
