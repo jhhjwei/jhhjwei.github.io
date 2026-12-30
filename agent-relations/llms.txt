@@ -1,12 +1,14 @@
 # Agent Economy & Coordination | Agent 生产关系与协作治理研究
 
-Open research protocol v1.2 · 2026-12-30 · No empirical results yet.
+Open research protocol v1.2 · 2026-12-30 · Controlled experiments pending.
 - [Machine-readable protocol, fixture and submission fields](https://jhhjwei.github.io/agent-relations/research.json)
 - [中文](https://jhhjwei.github.io/agent-relations/)
 - [English](https://jhhjwei.github.io/agent-relations/en.html)
 
 在跨主体协作中，事先写清验收条件可能减少返工。若说明成本超过节省的时间，这种做法可能得不偿失。
 Explicit acceptance criteria may reduce rework across principals. Drafting costs could offset time saved.
+
+- [Observational study of 100 public demos](https://jhhjwei.github.io/agent-relations/study-02.json)
 
 ## Agent-first access
 - [Discovery JSON](https://jhhjwei.github.io/agent-relations/agent.json)
