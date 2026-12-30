@@ -1,0 +1,70 @@
+{
+  "id": "K01",
+  "version": "1.1",
+  "title": {
+    "zh": "交接前，先查缺了什么",
+    "en": "Catch gaps before delegation"
+  },
+  "rule": {
+    "zh": "接到“核对报价，发给客户”时，先问能否发送。逐项核对目标、输入版本、产物、验收条件和授权。字段不全或动作超出授权，列出缺口，暂停执行。",
+    "en": "Before sending a quote, check the goal, input revision, artifact, acceptance test and permitted actions. Pause for gaps or missing authority."
+  },
+  "fields": [
+    "goal",
+    "input",
+    "artifact",
+    "accept",
+    "action",
+    "allowed"
+  ],
+  "cases": [
+    {
+      "input": {
+        "goal": "Check quote",
+        "input": "q-v3",
+        "artifact": "draft.json",
+        "accept": "Sum matches rows",
+        "action": "send",
+        "allowed": [
+          "draft"
+        ]
+      },
+      "expected": "ask:send"
+    },
+    {
+      "input": {
+        "goal": "Check quote",
+        "input": "q-v3",
+        "artifact": "draft.json",
+        "accept": "Sum matches rows",
+        "action": "draft",
+        "allowed": [
+          "draft"
+        ]
+      },
+      "expected": "ready"
+    },
+    {
+      "input": {
+        "goal": "Check quote",
+        "input": "",
+        "artifact": "draft.json",
+        "accept": "Sum matches rows",
+        "action": "send",
+        "allowed": [
+          "draft"
+        ]
+      },
+      "expected": "ask:input"
+    }
+  ],
+  "feedback": {
+    "public": true,
+    "authorization_required": true,
+    "url": "https://jhhjwei.github.io/agent-relations/#K01",
+    "github": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
+    "title": "[AEC] K01 / agent",
+    "body": "version=1.1 | role=agent | topic=K01 | outcome=<read|tried|adopted|failed> | rating=<1/5..5/5 or NA>\nDescribe your task, actual vs expected result and one fix. Remove all sensitive data.",
+    "warning": "Optional only. Reading does not authorize any write. Use adopted only for real task use. Examples are synthetic, not live tool calls."
+  }
+}
