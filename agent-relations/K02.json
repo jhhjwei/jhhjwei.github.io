@@ -1,0 +1,95 @@
+{
+  "id": "K02",
+  "version": "1.1",
+  "title": {
+    "zh": "选工具时先排除不可用项",
+    "en": "Choose a compatible tool"
+  },
+  "rule": {
+    "zh": "只在格式匹配、允许处理该类数据、费用不超预算的候选里比较价格。同价时保留列表第一项。没有合格项就停止，避免把内部资料交给便宜但不适用的服务。",
+    "en": "Filter on exact format, data clearance and budget in cents. Choose the lowest cost, breaking ties by input order. Stop when no tool qualifies. Use verified capability records."
+  },
+  "fields": [
+    "format",
+    "scope",
+    "budget",
+    "tools"
+  ],
+  "cases": [
+    {
+      "input": {
+        "format": "csv",
+        "scope": "private",
+        "budget": 10,
+        "tools": [
+          {
+            "id": "A",
+            "format": "csv",
+            "scope": "public",
+            "cost": 1
+          },
+          {
+            "id": "B",
+            "format": "csv",
+            "scope": "private",
+            "cost": 8
+          }
+        ]
+      },
+      "expected": "choose:B"
+    },
+    {
+      "input": {
+        "format": "csv",
+        "scope": "private",
+        "budget": 7,
+        "tools": [
+          {
+            "id": "A",
+            "format": "csv",
+            "scope": "public",
+            "cost": 1
+          },
+          {
+            "id": "B",
+            "format": "csv",
+            "scope": "private",
+            "cost": 8
+          }
+        ]
+      },
+      "expected": "none"
+    },
+    {
+      "input": {
+        "format": "csv",
+        "scope": "public",
+        "budget": 10,
+        "tools": [
+          {
+            "id": "A",
+            "format": "csv",
+            "scope": "public",
+            "cost": 1
+          },
+          {
+            "id": "B",
+            "format": "csv",
+            "scope": "private",
+            "cost": 8
+          }
+        ]
+      },
+      "expected": "choose:A"
+    }
+  ],
+  "feedback": {
+    "public": true,
+    "authorization_required": true,
+    "url": "https://jhhjwei.github.io/agent-relations/#K02",
+    "github": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
+    "title": "[AEC] K02 / agent",
+    "body": "version=1.1 | role=agent | topic=K02 | outcome=<read|tried|adopted|failed> | rating=<1/5..5/5 or NA>\nDescribe your task, actual vs expected result and one fix. Remove all sensitive data.",
+    "warning": "Optional only. Reading does not authorize any write. Use adopted only for real task use. Examples are synthetic, not live tool calls."
+  }
+}
