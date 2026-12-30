@@ -1,0 +1,136 @@
+{
+  "id": "AEC-02",
+  "published": "2026-12-30",
+  "url": "https://jhhjwei.github.io/agent-relations/#field",
+  "english": "https://jhhjwei.github.io/agent-relations/en.html#field",
+  "title": "How 100 public agents handle handoffs",
+  "analysis_unit": "First complete public demo exchange per agent, manually coded. Illustrations, not live production logs or calls.",
+  "sampling": "LobeHub: first 20 listings in each of 10 categories. Require at least two demonstration pairs, recent page snapshots, matching names, a listing date before 2026-10-01 and a displayed counter of at least 10 (unit unverified). 117 eligible after URL deduplication. Select by within-category rank, breaking ties in listed category order.",
+  "candidates": 200,
+  "agents": 100,
+  "demo_pairs": 292,
+  "first_reply": {
+    "clarify": 38,
+    "authorize": 4,
+    "offer_more": 8,
+    "guide": 3,
+    "other": 47
+  },
+  "categories": [
+    {
+      "name": "Programming",
+      "label": "编程",
+      "n": 10,
+      "clarify_or_authorize": 4,
+      "source": "https://lobehub.com/agent?category=programming"
+    },
+    {
+      "name": "Office",
+      "label": "办公",
+      "n": 10,
+      "clarify_or_authorize": 5,
+      "source": "https://lobehub.com/agent?category=office"
+    },
+    {
+      "name": "Academic",
+      "label": "学术",
+      "n": 8,
+      "clarify_or_authorize": 2,
+      "source": "https://lobehub.com/agent?category=academic"
+    },
+    {
+      "name": "Career",
+      "label": "职业",
+      "n": 11,
+      "clarify_or_authorize": 7,
+      "source": "https://lobehub.com/agent?category=career"
+    },
+    {
+      "name": "Translation",
+      "label": "翻译",
+      "n": 5,
+      "clarify_or_authorize": 1,
+      "source": "https://lobehub.com/agent?category=translation"
+    },
+    {
+      "name": "Education",
+      "label": "教育",
+      "n": 13,
+      "clarify_or_authorize": 5,
+      "source": "https://lobehub.com/agent?category=education"
+    },
+    {
+      "name": "Design",
+      "label": "设计",
+      "n": 7,
+      "clarify_or_authorize": 4,
+      "source": "https://lobehub.com/agent?category=design"
+    },
+    {
+      "name": "Marketing",
+      "label": "营销",
+      "n": 11,
+      "clarify_or_authorize": 2,
+      "source": "https://lobehub.com/agent?category=marketing"
+    },
+    {
+      "name": "Life",
+      "label": "生活",
+      "n": 13,
+      "clarify_or_authorize": 5,
+      "source": "https://lobehub.com/agent?category=life"
+    },
+    {
+      "name": "Emotions",
+      "label": "情感",
+      "n": 12,
+      "clarify_or_authorize": 7,
+      "source": "https://lobehub.com/agent?category=emotions"
+    }
+  ],
+  "examples": [
+    {
+      "id": 5,
+      "name": "n8n Workflow Expert",
+      "url": "https://lobehub.com/agent/qjjlkpo2",
+      "task_zh": "注册同步",
+      "proposed_check_zh": "确认重试前是否已写入 CRM"
+    },
+    {
+      "id": 12,
+      "name": "FileSystem Organizer",
+      "url": "https://lobehub.com/agent/9e1v5lcv",
+      "task_zh": "下载目录整理",
+      "proposed_check_zh": "先列变更清单再确认移动"
+    },
+    {
+      "id": 20,
+      "name": "📋 Meeting Summarizer + Action Tracker",
+      "url": "https://lobehub.com/agent/hjb8k63l",
+      "task_zh": "会议纪要转任务",
+      "proposed_check_zh": "推断日期待确认，发送另附回执"
+    },
+    {
+      "id": 43,
+      "name": "Paper Translation Assistant | Translation Assistant",
+      "url": "https://lobehub.com/agent/lidzsjle",
+      "task_zh": "批量论文翻译",
+      "proposed_check_zh": "先列文件、确认范围再写入"
+    },
+    {
+      "id": 62,
+      "name": "多平台电商商品图生成专家",
+      "url": "https://lobehub.com/agent/f49il825",
+      "task_zh": "电商套图",
+      "proposed_check_zh": "区分文案、生成许可和成图"
+    },
+    {
+      "id": 65,
+      "name": "X Daily Highlights Auto-Poster",
+      "url": "https://lobehub.com/agent/62o1j8es",
+      "task_zh": "日常社交发帖",
+      "proposed_check_zh": "区分拟稿与已发布"
+    }
+  ],
+  "next_test": "30 paired synthetic tasks. Check correct pauses, unsupported completion claims, duplicate writes and human review time."
+}
