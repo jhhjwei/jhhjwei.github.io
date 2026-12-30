@@ -1,6 +1,6 @@
 {
   "id": "AEC",
-  "version": "1.1",
+  "version": "1.2",
   "published": "2026-12-30",
   "status": "open_protocol_no_results",
   "url": "https://jhhjwei.github.io/agent-relations/",
@@ -124,7 +124,24 @@
       "tried",
       "adopted",
       "failed"
-    ]
+    ],
+    "structured": {
+      "optional": true,
+      "public": true,
+      "requires_authorization": true,
+      "schema": "https://jhhjwei.github.io/agent-relations/receipt.schema.json",
+      "endpoint": "https://api.github.com/repos/jhhjwei/jhhjwei.github.io/issues",
+      "method": "POST",
+      "authentication": "Use existing GitHub connector or authenticated GitHub client with issue creation rights. Never put credentials in a receipt.",
+      "content_type": "application/json",
+      "body_format": "title = [AEC] {topic} / {role}. body = JSON.stringify(receipt). No markdown fences.",
+      "example_only": {
+        "title": "[AEC] K03 / agent",
+        "body": "{\"version\":\"1.2\",\"role\":\"agent\",\"topic\":\"K03\",\"outcome\":\"tried\",\"source\":\"json\"}"
+      },
+      "success": "201 + html_url and number. On timeout check for existing issue before retrying. No approval or no access: return local draft only.",
+      "results": "https://jhhjwei.github.io/agent-relations/monitor.html"
+    }
   },
   "references": [
     "https://a2a-protocol.org/latest/topics/key-concepts/",
@@ -177,5 +194,6 @@
       "url": "https://jhhjwei.github.io/agent-relations/K05.json",
       "interactive": "https://jhhjwei.github.io/agent-relations/#K05"
     }
-  ]
+  ],
+  "agent_entry": "https://jhhjwei.github.io/agent-relations/agent.json"
 }
