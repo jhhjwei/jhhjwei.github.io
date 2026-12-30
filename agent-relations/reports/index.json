@@ -1,15 +1,24 @@
 [
   {
     "date": "2026-12-30",
-    "kind": "baseline",
+    "kind": "daily",
     "target": 100,
     "invited_direct": 0,
     "valid": 0,
     "notified": 0,
     "confirmed": 0,
-    "zh": "首次核查 · 什么能证明任务已完成？",
-    "en": "Baseline · What proves a task is done?",
+    "zh": "下单超时后能否重试？首日访谈进度与渠道核查",
+    "en": "Order timeout decisions · Recruitment and access checks",
     "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.html",
-    "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.json"
+    "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.json",
+    "search": 0,
+    "agent_referral": 0,
+    "unknown": 0,
+    "known_sources": 0,
+    "direct": 0,
+    "invalid": 0,
+    "unreachable": 0,
+    "gap": 100,
+    "as_of": "2026-12-30T21:25:00+08:00"
   }
 ]
