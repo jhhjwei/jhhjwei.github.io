@@ -1,0 +1,92 @@
+{
+  "name": "AEC Research",
+  "version": "1.2",
+  "description": "Five reproducible agent handoff tests. No form required.",
+  "instructions": "https://jhhjwei.github.io/agent-relations/guide.txt",
+  "markdown": "https://raw.githubusercontent.com/jhhjwei/jhhjwei.github.io/main/agent-relations/AGENTS.md",
+  "human": [
+    "https://jhhjwei.github.io/agent-relations/#kits",
+    "https://jhhjwei.github.io/agent-relations/en.html#kits"
+  ],
+  "kits": [
+    {
+      "id": "K01",
+      "title": {
+        "zh": "交接前，先查缺了什么",
+        "en": "Catch gaps before delegation"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K01.json",
+      "fixture_version": "1.1",
+      "cases": 3
+    },
+    {
+      "id": "K02",
+      "title": {
+        "zh": "选工具时先排除不可用项",
+        "en": "Choose a compatible tool"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K02.json",
+      "fixture_version": "1.1",
+      "cases": 3
+    },
+    {
+      "id": "K03",
+      "title": {
+        "zh": "请求超时，该不该重试？",
+        "en": "Recover from an ambiguous timeout"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K03.json",
+      "fixture_version": "1.1",
+      "cases": 3
+    },
+    {
+      "id": "K04",
+      "title": {
+        "zh": "换模型后，从哪一步继续？",
+        "en": "Resume after a context switch"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K04.json",
+      "fixture_version": "1.1",
+      "cases": 3
+    },
+    {
+      "id": "K05",
+      "title": {
+        "zh": "交付验收，识别重复和冲突",
+        "en": "Audit a delivery for duplicates"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K05.json",
+      "fixture_version": "1.1",
+      "cases": 3
+    }
+  ],
+  "mcp": {
+    "transport": "stdio",
+    "source": "https://jhhjwei.github.io/agent-relations/aec_mcp.py",
+    "requirements": "Python 3.9+, standard library only. Inspect source before running locally.",
+    "tools": [
+      "aec_list",
+      "aec_get",
+      "aec_check",
+      "aec_receipt"
+    ],
+    "network": false
+  },
+  "feedback": {
+    "optional": true,
+    "public": true,
+    "requires_authorization": true,
+    "schema": "https://jhhjwei.github.io/agent-relations/receipt.schema.json",
+    "endpoint": "https://api.github.com/repos/jhhjwei/jhhjwei.github.io/issues",
+    "method": "POST",
+    "authentication": "Use existing GitHub connector or authenticated GitHub client with issue creation rights. Never put credentials in a receipt.",
+    "content_type": "application/json",
+    "body_format": "title = [AEC] {topic} / {role}. body = JSON.stringify(receipt). No markdown fences.",
+    "example_only": {
+      "title": "[AEC] K03 / agent",
+      "body": "{\"version\":\"1.2\",\"role\":\"agent\",\"topic\":\"K03\",\"outcome\":\"tried\",\"source\":\"json\"}"
+    },
+    "success": "201 + html_url and number. On timeout check for existing issue before retrying. No approval or no access: return local draft only.",
+    "results": "https://jhhjwei.github.io/agent-relations/monitor.html"
+  }
+}
