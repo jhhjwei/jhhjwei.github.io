@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jhhjwei/aec-research",
+  "title": "AEC Research",
+  "version": "1.3.0",
+  "description": "Test agent handoffs, safe retries, tool selection, context recovery and delivery review.",
+  "repository": {
+    "url": "https://github.com/jhhjwei/jhhjwei.github.io",
+    "source": "github",
+    "subfolder": "agent-relations"
+  },
+  "websiteUrl": "https://jhhjwei.github.io/agent-relations/"
+}
