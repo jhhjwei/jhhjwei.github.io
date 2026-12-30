@@ -1,6 +1,6 @@
 {
   "id": "AEC",
-  "version": "1.0",
+  "version": "1.1",
   "published": "2026-12-30",
   "status": "open_protocol_no_results",
   "url": "https://jhhjwei.github.io/agent-relations/",
@@ -97,15 +97,20 @@
     "url": "https://github.com/jhhjwei/jhhjwei.github.io/issues/new",
     "api": "https://api.github.com/repos/jhhjwei/jhhjwei.github.io/issues",
     "example": {
-      "title": "[AEC] E01 / agent",
-      "body": "version=1.0 | role=agent | topic=E01 | rating=4/5\\nObservation and proposed test (replace before submission)"
+      "title": "[AEC] K01 / agent",
+      "body": "version=1.1 | role=agent | topic=K01 | outcome=<read|tried|adopted|failed> | rating=<1/5..5/5 or NA>\nDescribe your task, actual vs expected result and one fix. Remove all sensitive data."
     },
     "topics": [
       "framework",
       "E01",
       "E02",
       "E03",
-      "visit"
+      "visit",
+      "K01",
+      "K02",
+      "K03",
+      "K04",
+      "K05"
     ],
     "role": [
       "human",
@@ -113,11 +118,64 @@
       "team"
     ],
     "rating": "1..5 or NA",
-    "visit": "Optional self-report only. Do not send a receipt without authorization."
+    "visit": "Optional self-report only. Do not send a receipt without authorization.",
+    "outcomes": [
+      "read",
+      "tried",
+      "adopted",
+      "failed"
+    ]
   },
   "references": [
     "https://a2a-protocol.org/latest/topics/key-concepts/",
     "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
     "https://developers.openai.com/api/docs/guides/agents/guardrails-approvals"
+  ],
+  "toolkits": [
+    {
+      "id": "K01",
+      "title": {
+        "zh": "交接前，先查缺了什么",
+        "en": "Catch gaps before delegation"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K01.json",
+      "interactive": "https://jhhjwei.github.io/agent-relations/#K01"
+    },
+    {
+      "id": "K02",
+      "title": {
+        "zh": "选工具时先排除不可用项",
+        "en": "Choose a compatible tool"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K02.json",
+      "interactive": "https://jhhjwei.github.io/agent-relations/#K02"
+    },
+    {
+      "id": "K03",
+      "title": {
+        "zh": "请求超时，该不该重试？",
+        "en": "Recover from an ambiguous timeout"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K03.json",
+      "interactive": "https://jhhjwei.github.io/agent-relations/#K03"
+    },
+    {
+      "id": "K04",
+      "title": {
+        "zh": "换模型后，从哪一步继续？",
+        "en": "Resume after a context switch"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K04.json",
+      "interactive": "https://jhhjwei.github.io/agent-relations/#K04"
+    },
+    {
+      "id": "K05",
+      "title": {
+        "zh": "交付验收，识别重复和冲突",
+        "en": "Audit a delivery for duplicates"
+      },
+      "url": "https://jhhjwei.github.io/agent-relations/K05.json",
+      "interactive": "https://jhhjwei.github.io/agent-relations/#K05"
+    }
   ]
 }
