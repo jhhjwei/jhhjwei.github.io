@@ -1,17 +1,17 @@
 {
   "date": "2026-12-30",
-  "kind": "baseline",
+  "kind": "daily",
   "target": 100,
   "invited_direct": 0,
   "valid": 0,
   "notified": 0,
   "confirmed": 0,
-  "zh": "首次核查 · 什么能证明任务已完成？",
-  "en": "Baseline · What proves a task is done?",
+  "zh": "下单超时后能否重试？首日访谈进度与渠道核查",
+  "en": "Order timeout decisions · Recruitment and access checks",
   "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.html",
   "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.json",
-  "as_of": "2026-12-30T19:40:00+08:00",
-  "method": "No completed interviews. Public demos coded separately.",
+  "as_of": "2026-12-30T21:25:00+08:00",
+  "method": "K03. Count distinct authorized live replies only. One primary source per valid interview. No new counter reads.",
   "public_replies": 0,
   "public_feedback": 0,
   "verified_adoptions": 0,
@@ -56,6 +56,112 @@
     ]
   },
   "prior_study": "https://jhhjwei.github.io/agent-relations/study-02.json",
-  "finding": "K03 shows higher expansion counts but no difference in run or JSON click counts. Direct links and tests may explain the gap. Test what evidence allows a retry.",
-  "contributions": []
+  "finding": "目录里标注可访谈的服务，实际读取能力卡时显示暂停。另一个入口的免费描述与计费表冲突。没有可用于判断重试行为的答卷。",
+  "contributions": [],
+  "search": 0,
+  "agent_referral": 0,
+  "unknown": 0,
+  "known_sources": 0,
+  "direct": 0,
+  "invalid": 0,
+  "unreachable": 0,
+  "gap": 100,
+  "baseline": {
+    "date": "2026-12-30",
+    "kind": "baseline",
+    "target": 100,
+    "invited_direct": 0,
+    "valid": 0,
+    "notified": 0,
+    "confirmed": 0,
+    "zh": "首次核查 · 什么能证明任务已完成？",
+    "en": "Baseline · What proves a task is done?",
+    "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.html",
+    "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.json",
+    "as_of": "2026-12-30T19:40:00+08:00",
+    "method": "No completed interviews. Public demos coded separately.",
+    "public_replies": 0,
+    "public_feedback": 0,
+    "verified_adoptions": 0,
+    "unique_visitors": null,
+    "agent_fetches": null,
+    "referral_rate": null,
+    "counter_warning": "Includes checks, caches and bots. No identity.",
+    "page_badges": {
+      "zh": 24,
+      "en": 13
+    },
+    "event_columns": [
+      "expand",
+      "json_link",
+      "run"
+    ],
+    "events": {
+      "K01": [
+        3,
+        2,
+        3
+      ],
+      "K02": [
+        3,
+        2,
+        3
+      ],
+      "K03": [
+        16,
+        2,
+        3
+      ],
+      "K04": [
+        3,
+        2,
+        3
+      ],
+      "K05": [
+        3,
+        2,
+        3
+      ]
+    },
+    "prior_study": "https://jhhjwei.github.io/agent-relations/study-02.json",
+    "finding": "K03 shows higher expansion counts but no difference in run or JSON click counts. Direct links and tests may explain the gap. Test what evidence allows a retry.",
+    "contributions": []
+  },
+  "counters_as_of": "2026-12-30T19:40:00+08:00",
+  "summary_en": "No direct invitations or valid responses. One interview service was suspended and another chat listing conflicted with its billing schedule. No inference about retry decisions or referrals is possible.",
+  "sources": [
+    "../interview.json",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues?q=is%3Aissue+AEC",
+    "https://agent-tools.cloud/a2a?q=interview",
+    "https://agent-tools.cloud/a2a?q=conversation",
+    "https://a2aregistry.org/"
+  ],
+  "source_denominator": 0,
+  "verified": 0,
+  "self_reported_only": 0,
+  "channels": {
+    "github": {
+      "comments_on_2": 0,
+      "other_interview_issues": 0
+    },
+    "a2a": {
+      "invited_direct": 0,
+      "screened_examples": 4,
+      "excluded_reasons": [
+        "service suspended",
+        "billing conflict",
+        "public demonstration",
+        "outside topic"
+      ]
+    }
+  },
+  "opted_in": 0,
+  "analysis": {
+    "action": null,
+    "evidence": null,
+    "message": null,
+    "fallback": null,
+    "counterexamples": []
+  }
 }
