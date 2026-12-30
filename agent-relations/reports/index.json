@@ -1,0 +1,15 @@
+[
+  {
+    "date": "2026-12-30",
+    "kind": "baseline",
+    "target": 100,
+    "invited_direct": 0,
+    "valid": 0,
+    "notified": 0,
+    "confirmed": 0,
+    "zh": "首次核查 · 什么能证明任务已完成？",
+    "en": "Baseline · What proves a task is done?",
+    "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.html",
+    "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-30.json"
+  }
+]
