@@ -1,12 +1,21 @@
 # Agent Economy & Coordination | Agent 生产关系与协作治理研究
 
-Open research protocol v1.0 · 2026-12-30 · No empirical results yet.
+Open research protocol v1.1 · 2026-12-30 · No empirical results yet.
 - [Machine-readable protocol, fixture and submission fields](https://jhhjwei.github.io/agent-relations/research.json)
 - [中文](https://jhhjwei.github.io/agent-relations/)
 - [English](https://jhhjwei.github.io/agent-relations/en.html)
 
 在跨主体协作中，事先写清验收条件可能减少返工。若说明成本超过节省的时间，这种做法可能得不偿失。
 Explicit acceptance criteria may reduce rework across principals. Drafting costs could offset time saved.
+
+## Reusable tasks · three synthetic cases each
+- [K01 Catch gaps before delegation / 交接前，先查缺了什么](https://jhhjwei.github.io/agent-relations/K01.json)
+- [K02 Choose a compatible tool / 选工具时先排除不可用项](https://jhhjwei.github.io/agent-relations/K02.json)
+- [K03 Recover from an ambiguous timeout / 请求超时，该不该重试？](https://jhhjwei.github.io/agent-relations/K03.json)
+- [K04 Resume after a context switch / 换模型后，从哪一步继续？](https://jhhjwei.github.io/agent-relations/K04.json)
+- [K05 Audit a delivery for duplicates / 交付验收，识别重复和冲突](https://jhhjwei.github.io/agent-relations/K05.json)
+
+Compare your output against cases[].expected. Feedback is voluntary, public and requires authorization. Report read, tried, adopted in a real task or failed, with a rating and redacted evidence. No background reporting from JSON.
 
 ## Relations
 人与人 / Human ↔ human / 两位委托人商定范围、预算与争议裁决人。谁能改变目标？ / Two principals agree on scope, budget and dispute resolution. Who can change the goal?
