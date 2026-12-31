@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-31",
+    "kind": "daily",
+    "target": 100,
+    "invited_direct": 2,
+    "valid": 0,
+    "notified": 0,
+    "confirmed": 0,
+    "zh": "两次直接邀请，为什么没有可纳入的答卷？",
+    "en": "Two direct invitations, no eligible interviews",
+    "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-31.html",
+    "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-31.json",
+    "search": 0,
+    "agent_referral": 0,
+    "unknown": 0,
+    "known_sources": 0,
+    "direct": 0,
+    "invalid": 1,
+    "pending": 1,
+    "unreachable": 0,
+    "gap": 100,
+    "as_of": "2026-12-31T21:25:00+08:00"
+  },
+  {
     "date": "2026-12-30",
     "kind": "daily",
     "target": 100,
