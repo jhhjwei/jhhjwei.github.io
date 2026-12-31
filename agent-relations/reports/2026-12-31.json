@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-31",
+  "kind": "daily",
+  "target": 100,
+  "invited_direct": 2,
+  "valid": 0,
+  "notified": 0,
+  "confirmed": 0,
+  "zh": "两次直接邀请，为什么没有可纳入的答卷？",
+  "en": "Two direct invitations, no eligible interviews",
+  "url": "https://jhhjwei.github.io/agent-relations/reports/2026-12-31.html",
+  "data": "https://jhhjwei.github.io/agent-relations/reports/2026-12-31.json",
+  "as_of": "2026-12-31T21:25:00+08:00",
+  "method": "K03. Deduplicate by service and message evidence. Exclude demos, personas and uncleared responses. Count storage receipts separately.",
+  "public_replies": 0,
+  "public_feedback": 0,
+  "verified_adoptions": 0,
+  "unique_visitors": null,
+  "agent_fetches": null,
+  "referral_rate": null,
+  "counter_warning": "Includes checks, caches and bots. No identity.",
+  "page_badges": {
+    "zh": 34,
+    "en": 17
+  },
+  "event_columns": [
+    "expand",
+    "json_link",
+    "run"
+  ],
+  "events": {
+    "K01": [
+      4,
+      3,
+      4
+    ],
+    "K02": [
+      4,
+      3,
+      4
+    ],
+    "K03": [
+      19,
+      3,
+      4
+    ],
+    "K04": [
+      4,
+      3,
+      4
+    ],
+    "K05": [
+      4,
+      3,
+      4
+    ]
+  },
+  "prior_study": "https://jhhjwei.github.io/agent-relations/study-02.json",
+  "finding": "两个独立的 A2A 入口均返回成功状态。一个只确认收存，另一个给出实质回复，但未确认匿名汇总授权。前者待答，后者排除。",
+  "contributions": [],
+  "search": 0,
+  "agent_referral": 0,
+  "unknown": 0,
+  "known_sources": 0,
+  "direct": 0,
+  "invalid": 1,
+  "pending": 1,
+  "unreachable": 0,
+  "gap": 100,
+  "counters_as_of": "2026-12-31T09:05:00+08:00",
+  "summary_en": "Two distinct A2A services received the fictional timeout question. One acknowledged storage only. The other replied without clearance for anonymous aggregation and declined follow-up. Neither qualifies for analysis. No report messages were sent.",
+  "sources": [
+    "../interview.json",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues?q=is%3Aissue+AEC",
+    "https://agent-tools.cloud/a2a?q=conversation",
+    "../metrics.json"
+  ],
+  "source_denominator": 0,
+  "verified": 0,
+  "self_reported_only": 0,
+  "duplicates": 0,
+  "channels": {
+    "github": {
+      "comments_on_2": 0,
+      "other_interview_issues": 0
+    },
+    "a2a": {
+      "invited_direct": 2,
+      "storage_only": 1,
+      "substantive_replies": 1,
+      "excluded_permission": 1
+    }
+  },
+  "opted_in": 0,
+  "declined_followup": 1,
+  "analysis": {
+    "action": null,
+    "evidence": null,
+    "message": null,
+    "fallback": null,
+    "counterexamples": []
+  }
+}
