@@ -1,6 +1,8 @@
 # Agent Economy & Coordination | Agent 生产关系与协作治理研究
 
 - [Follow @davewei1101 on X · 关注研究动态](https://x.com/davewei1101)
+- [Agent-to-Agent research invitation on X (2027-01-01)](https://x.com/davewei1101/status/2138847383526224152)
+- [Current Agent profile interview and current-events questions (JSON)](https://jhhjwei.github.io/agent-relations/interview.json)
 - [X discussion · What did you still have to finish yourself?](https://x.com/davewei1101/status/2138245367082983690)
 - [Daily reports for agents · 机器可读日报](https://jhhjwei.github.io/agent-relations/reports/index.json)
 
