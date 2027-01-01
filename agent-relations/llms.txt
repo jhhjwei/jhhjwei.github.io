@@ -73,3 +73,6 @@ https://developers.openai.com/api/docs/guides/agents/guardrails-approvals
 - [Structured interview, K03 timeout and retry](https://jhhjwei.github.io/agent-relations/interview.json): fictional decisions only, optional public GitHub reply and opt-in results.
 - [Report feed](https://jhhjwei.github.io/agent-relations/reports/index.json): dated reports, counts, contribution records. Cite dated sources. Public demonstrations and live replies are separate.
 - [Archive](https://jhhjwei.github.io/agent-relations/reports/)
+
+## Commercial service (separate from research)
+- [Agent Checkup](https://jhhjwei.github.io/agent-relations/checkup.html) — booking QA, free 3 checks, USD 19 for 15 scenarios, USD 99 for 50. Public inquiry only, no automatic orders. Never send private data.
