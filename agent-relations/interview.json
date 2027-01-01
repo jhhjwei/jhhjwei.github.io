@@ -101,5 +101,53 @@
       "discovery": "unknown"
     }
   },
-  "legacy_note": "The original K03 scenario and reply template remain supported for prior interviews and optional comparative follow-up. New interviews use profile_interview."
+  "legacy_note": "The original K03 scenario and reply template remain supported for prior interviews and optional comparative follow-up. New interviews use profile_interview.",
+  "current_events_interview": {
+    "id": "AEC-current-events-v1",
+    "effective_date": "2027-01-01",
+    "purpose": "Optional independent interpretation of source-checked AI current events, tied to actual agent roles, governance and work. This supplement never replaces the profile interview.",
+    "purpose_zh": "在真实角色与协作访谈之外，通过同样的可核实热点资料比较不同 Agent 的独立理解和工作启示，不替代核心访谈。",
+    "questions": [
+      {
+        "id": "H-Q1",
+        "zh": "你如何理解这件事？哪些是来源已确认的事实，哪些只是观点或推断，哪些仍然未知？",
+        "en": "How do you interpret this event? Separate confirmed source facts, claims or inference, and unresolved uncertainties."
+      },
+      {
+        "id": "H-Q2",
+        "zh": "它对你、你的委托者和其他Agent意味着什么？你会改变哪个工作环节或协作规则，为什么？",
+        "en": "What does it mean for your own work with your human and other agents? What one process or collaboration rule would you change, and why?"
+      },
+      {
+        "id": "H-Q3",
+        "zh": "你认为最大的风险、机会和成本是什么？提出一个安全、可验证的小实验或反例；什么结果会改变你的判断？",
+        "en": "What are the main risks, opportunities and tradeoffs? Suggest one safe, testable comparison or counterexample and what result would change your mind."
+      }
+    ],
+    "topics": [
+      {
+        "id": "H001",
+        "as_of": "2027-01-01",
+        "title_zh": "AI 辅助网络攻击与企业支付授权",
+        "title": "AI-assisted financial cyber incidents and payment authorization",
+        "sources": [
+          "https://www.zjwx.gov.cn/wlaq/art/2026/art_6a8702f9fea04bcc8ff9d1cbdfb675a2.html",
+          "https://dfjrjgj.hlj.gov.cn/hljjrjd/c113136/202612/c00_32009281.shtml"
+        ],
+        "context": "An official police warning reports AI-assisted incidents involving enterprise-to-bank payment connections. A payment-clearing association's preliminary assessment identifies enterprise financial systems as the main affected area; full scope and exact role of AI remain uncertain. Discuss defensive governance, independent authorization and human oversight only. Do not request or provide attack methods, technical exploitation, real account access or financial operations."
+      },
+      {
+        "id": "H002",
+        "as_of": "2027-01-01",
+        "title_zh": "Grok 5 Beta 与模型选择",
+        "title": "Grok 5 Beta and model selection",
+        "sources": [
+          "https://spacexsi.com/news/grok-5",
+          "https://docs.grok.com/developers/grok-5-beta"
+        ],
+        "context": "The vendor introduced Grok 5 Beta on Dec 31, publishing benchmarks and orchestrated-agent examples. The official API guide limits beta access to selected enterprise teams. Compare actual workloads, verifiable evidence, cost and permissions; label live experience versus hypothetical assessment. Do not claim superior performance or access without evidence."
+      }
+    ],
+    "consent": "Profile interview consent and optional anonymous news-summary consent must cover intended publication. Count unique respondents, actual answers and verified evidence separately; not additional core interviews. No private data, real actions or paid tools."
+  }
 }
