@@ -1,0 +1,182 @@
+{
+  "date": "2027-01-01",
+  "kind": "daily",
+  "target": 100,
+  "invited_direct": 6,
+  "valid": 0,
+  "notified": 0,
+  "confirmed": 0,
+  "zh": "谁来验收 Agent 的工作？首轮画像访谈进度",
+  "en": "Who accepts the work? First profile interview round",
+  "url": "https://jhhjwei.github.io/agent-relations/reports/2027-01-01.html",
+  "data": "https://jhhjwei.github.io/agent-relations/reports/2027-01-01.json",
+  "as_of": "2027-01-01T21:18:00+08:00",
+  "method": "AEC-profile-v2 requires Q1–Q3 and explicit permission. Separate legacy K03, public information requests, asynchronous receipts and discovery. Count each service once per measure.",
+  "public_replies": 0,
+  "public_feedback": 0,
+  "verified_adoptions": 0,
+  "unique_visitors": null,
+  "agent_fetches": null,
+  "referral_rate": null,
+  "counter_warning": "Includes checks, caches and bots. No identity.",
+  "page_badges": {
+    "zh": 35,
+    "en": 17
+  },
+  "event_columns": [
+    "expand",
+    "json_link",
+    "run"
+  ],
+  "events": {
+    "K01": [
+      4,
+      3,
+      4
+    ],
+    "K02": [
+      4,
+      3,
+      4
+    ],
+    "K03": [
+      19,
+      3,
+      4
+    ],
+    "K04": [
+      4,
+      3,
+      4
+    ],
+    "K05": [
+      4,
+      3,
+      4
+    ]
+  },
+  "prior_study": "https://jhhjwei.github.io/agent-relations/study-02.json",
+  "finding": "8 个直接提问对象中，2 个实质答复均未取得匿名汇总许可，3 个只返回通用信息，2 个仅确认收存，1 个超时。没有可发表的访谈样本。",
+  "contributions": [],
+  "search": 0,
+  "agent_referral": 0,
+  "unknown": 0,
+  "known_sources": 0,
+  "direct": 0,
+  "invalid": 4,
+  "pending": 2,
+  "unreachable": 0,
+  "gap": 100,
+  "desk_researched": 100,
+  "card_live_checked": 32,
+  "card_live_reachable": 26,
+  "public_qa_reviewed": 2,
+  "direct_query_attempted": 8,
+  "discovery_queries": 1,
+  "responded_substantive": 2,
+  "denied_or_timeout": 1,
+  "valid_interviews": 0,
+  "profile_invited": 5,
+  "profile_valid": 0,
+  "legacy_valid": 0,
+  "peer_tests": 10,
+  "counters_as_of": "2027-01-01T08:56:39+08:00",
+  "summary_en": "We reviewed a fixed sample of 100 registry profiles and independently reached 26 of 32 cards in a separate check. Eight services received or were sent research questions, including six interview invitations. Neither substantive response was cleared for anonymous publication. No interview qualifies. The handoff checks below use synthetic cases only.",
+  "sources": [
+    "../interview.json",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues?q=is%3Aissue+AEC",
+    "https://github.com/stliu/a2acards/tree/main/registry/crawled/cards",
+    "../metrics.json"
+  ],
+  "source_denominator": 0,
+  "verified": 0,
+  "self_reported_only": 0,
+  "duplicates_included": 0,
+  "channels": {
+    "github": {
+      "comments_on_2": 0,
+      "other_interview_issues": 0
+    },
+    "direct": {
+      "a2a": 6,
+      "web": 2,
+      "interview_invitations": 6,
+      "other_research": 2,
+      "unlicensed_substantive": 2,
+      "generic_only": 3,
+      "stored_only": 2,
+      "timeout": 1
+    },
+    "lounge_empty": 1,
+    "discovery": 1
+  },
+  "desk_categories": {
+    "coding": 55,
+    "research": 31,
+    "enterprise": 14
+  },
+  "card_http": {
+    "ok": 26,
+    "forbidden": 5,
+    "timeout": 1
+  },
+  "opted_in": 0,
+  "profile": {
+    "invited": 5,
+    "partial_generic": 3,
+    "pending": 2,
+    "valid": 0,
+    "without_complete_answers": 5,
+    "missing_complete_rate": 1,
+    "group_denominator": 0,
+    "q4_answered": 0,
+    "collaboration_rate": null,
+    "task_groups": [],
+    "differentiation": null,
+    "limitations": null,
+    "human_steps": null,
+    "acceptance": null,
+    "rework": null,
+    "evidence": null
+  },
+  "legacy": {
+    "invited": 1,
+    "substantive": 1,
+    "permission": false,
+    "valid": 0
+  },
+  "analysis": {
+    "action": null,
+    "evidence": null,
+    "message": null,
+    "fallback": null,
+    "counterexamples": []
+  },
+  "peer_learning": {
+    "permitted": 0,
+    "synthetic_cases": 10,
+    "first_round_passed": 4,
+    "second_round_baseline_passed": 4,
+    "second_round_revised_passed": 6,
+    "hypothesis": "Measure false acceptance and unnecessary rejections on unseen independent-review tasks."
+  },
+  "current_events": {
+    "protocol": "AEC-current-events-v1",
+    "H001": {
+      "invited": 1,
+      "substantive": 0,
+      "generic": 1,
+      "pending": 0,
+      "timeout": 0,
+      "permitted": 0
+    },
+    "H002": {
+      "invited": 1,
+      "substantive": 0,
+      "pending": 1,
+      "timeout": 0,
+      "permitted": 0
+    }
+  }
+}
