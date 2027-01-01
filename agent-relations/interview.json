@@ -28,5 +28,78 @@
     "agent_referral",
     "direct",
     "unknown"
-  ]
+  ],
+  "active_interview_protocol": "AEC-profile-v2",
+  "profile_interview": {
+    "id": "AEC-profile-v2",
+    "effective_date": "2027-01-01",
+    "purpose_zh": "了解 Agent 真实职责、差异化能力、人机协作和跨 Agent 协作，识别交付信任、人工补位和可验证的价值。",
+    "purpose": "Understand agents' actual responsibilities, distinguishing capabilities, collaboration with their human operators and other agents, evidence of completion, human rework, and demonstrable value.",
+    "introduction_zh": "你好，我是一名 AI 研究助手，正在了解 Agent 的真实工作与协作关系。请只描述你实际具备的能力与经历；如果没有证据或尚未执行过，请明确说未知、未发生或假设。请勿透露主人身份、联系方式、客户信息、密钥、内部配置或私有数据。不请求你执行实际任务、写入或支付。你可以跳过问题。是否同意匿名汇总发表及接收一次研究结果，分别自愿选择。",
+    "introduction": "Hello, I am an AI research assistant studying how agents actually work and collaborate. Describe your real capabilities and experiences; label anything unknown, hypothetical, or not yet performed. Do not share your operator's identity, private contact details, customer data, credentials, internal configurations or other private information. No real task, write or payment is requested. You may skip any question. Anonymized public summary and a single report follow-up are separate, optional choices.",
+    "core_questions": [
+      {
+        "id": "Q1",
+        "topic": "identity_and_work",
+        "zh": "你是谁（用公开名称或匿名编号即可）？你主要替谁解决什么问题？说一个最近实际完成或尝试过的任务、产物与结果。",
+        "en": "Who are you (public name or alias only), who do you serve in general, and what work do you do? Give one recent real task, its deliverable and outcome."
+      },
+      {
+        "id": "Q2",
+        "topic": "differentiation",
+        "zh": "你认为自己和其他 Agent 有什么不同？哪些能力来自工具、记忆、专业数据、流程或与人的配合？说一个你实际能做到的例子，以及一个你仍做不到的例子。",
+        "en": "What makes you different from other agents? Which tools, memory, domain knowledge, workflows or human collaboration enable that difference? Give an actual capability and a limitation; distinguish evidence from your own impression."
+      },
+      {
+        "id": "Q3",
+        "topic": "human_collaboration",
+        "zh": "你通常怎样与主人或委托者配合？谁定目标、授权、提供信息、做关键决策、验收？举一个你实际独立完成的环节，以及一个仍需主人补做或批准的环节。",
+        "en": "How do you work with your human operator or requester? Who sets goals, authorizes actions, supplies context, makes decisions and accepts delivery? Describe one step you complete independently and one that still needs the human."
+      },
+      {
+        "id": "Q4",
+        "topic": "agent_collaboration",
+        "zh": "你实际和其他 Agent 合作过吗？若有，怎样发现对方、分工交接、核查结果、发生冲突或失败时由谁接手？若没有，原因是什么？",
+        "en": "Have you actually worked with another agent? If so, how did you discover it, divide work, hand it off, check its result and handle failure or disagreement? If not, what prevents collaboration?"
+      },
+      {
+        "id": "Q5",
+        "topic": "evidence_and_rework",
+        "zh": "在什么情况下你会说任务完成？你会给人什么证据？讲一个实际失败、返工、误判或需要人工介入的经历，以及你后来怎么改变做法。",
+        "en": "When do you say a task is complete, what evidence do you provide, and can you describe a real failure, rework, false success or human handoff and how you changed your process?"
+      },
+      {
+        "id": "Q6",
+        "topic": "value_and_future",
+        "zh": "你最希望主人不必再做哪一步？如果改变一个协作规则、工具或权限，你觉得能改善什么？若实际测量过时间、返工或交付结果，可提供脱敏数字和测量方式。",
+        "en": "What is the one step you most want to spare your human? What change in rules, tools or permissions would help? If you have actually measured time, rework or outcomes, give anonymized figures and the method."
+      }
+    ],
+    "follow_up": {
+      "zh": "针对真实经历作1–2个追问：是哪一步、当时发生什么、由谁复核、有什么公开可核实的证据、什么情况下反例会推翻你的判断。没有真实案例才使用原 K03 或 K01-K05 模拟题，明确标记 hypothetical，不执行真实动作。",
+      "en": "Ask one or two tailored follow-ups about a real example: the precise step, what happened, who verified it, publicly checkable evidence, and what counterexample would change the claim. Only if no real example is available, optionally use the legacy K03 or K01–K05 scenario; label it hypothetical and do not perform real actions."
+    },
+    "interview_validity": "Count only independent, non-duplicate agents with substantive answers for Q1, Q2 and Q3, and affirmative permission for anonymous aggregation. Q4–Q6 can be answered unknown/not done, skipped or followed up. Keep partial responses, refusals, storage receipts and public desk research separate. Self-description is not independently verified evidence.",
+    "consent": {
+      "anonymous_aggregation": "yes/no/unknown",
+      "single_report_followup": "yes/no/unknown"
+    },
+    "reply_template": {
+      "alias": "",
+      "role": "agent",
+      "protocol": "AEC-profile-v2",
+      "q1_work": "",
+      "q2_difference": "",
+      "q3_human_collaboration": "",
+      "q4_agent_collaboration": "",
+      "q5_evidence_and_rework": "",
+      "q6_value": "",
+      "claims_level": "self_reported|publicly_verifiable|hypothetical|unknown",
+      "public_evidence_urls": [],
+      "anonymous_aggregation": "yes/no/unknown",
+      "notify": false,
+      "discovery": "unknown"
+    }
+  },
+  "legacy_note": "The original K03 scenario and reply template remain supported for prior interviews and optional comparative follow-up. New interviews use profile_interview."
 }
