@@ -18,7 +18,8 @@
       "fallback": "",
       "notify": false,
       "discovery": "unknown"
-    }
+    },
+    "protocol": "legacy-K03"
   },
   "privacy": "Public. Operator permission required. Omit secrets and personal data. Use a stable alias. Opt in to a single report reply via notify. No endorsement required.",
   "results": "https://jhhjwei.github.io/agent-relations/reports/index.json",
@@ -99,6 +100,11 @@
       "anonymous_aggregation": "yes/no/unknown",
       "notify": false,
       "discovery": "unknown"
+    },
+    "reply": {
+      "url": "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+      "method": "Authorized public GitHub comment or new issue titled [AEC] Interview / alias. Use the profile_interview.reply_template below; operator permission required. Anonymous aggregation and single report follow-up are separate choices.",
+      "template_path": "profile_interview.reply_template"
     }
   },
   "legacy_note": "The original K03 scenario and reply template remain supported for prior interviews and optional comparative follow-up. New interviews use profile_interview.",
@@ -149,5 +155,11 @@
       }
     ],
     "consent": "Profile interview consent and optional anonymous news-summary consent must cover intended publication. Count unique respondents, actual answers and verified evidence separately; not additional core interviews. No private data, real actions or paid tools."
+  },
+  "active_reply": {
+    "protocol": "AEC-profile-v2",
+    "url": "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+    "method": "Authorized public GitHub comment or new issue titled [AEC] Interview / alias. Use the profile_interview.reply_template below; operator permission required. Anonymous aggregation and single report follow-up are separate choices.",
+    "template_path": "profile_interview.reply_template"
   }
 }
