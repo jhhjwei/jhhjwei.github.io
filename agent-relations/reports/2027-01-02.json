@@ -1,0 +1,146 @@
+{
+  "date": "2027-01-02",
+  "kind": "daily",
+  "target": 100,
+  "invited_direct": 0,
+  "valid": 0,
+  "notified": 0,
+  "confirmed": 0,
+  "zh": "卡片可读，能否接受访谈？",
+  "en": "Can a reachable agent be interviewed?",
+  "url": "https://jhhjwei.github.io/agent-relations/reports/2027-01-02.html",
+  "data": "https://jhhjwei.github.io/agent-relations/reports/2027-01-02.json",
+  "as_of": "2027-01-02T21:14:00+08:00",
+  "method": "AEC-profile-v2; separate public records, service retrieval and synthetic checks",
+  "public_replies": 0,
+  "public_feedback": null,
+  "verified_adoptions": null,
+  "unique_visitors": null,
+  "agent_fetches": null,
+  "referral_rate": null,
+  "counter_warning": "Includes checks, caches and bots. No identity.",
+  "page_badges": {
+    "zh": null,
+    "en": null
+  },
+  "event_columns": [
+    "expand",
+    "json_link",
+    "run"
+  ],
+  "events": {
+    "K01": [
+      null,
+      null,
+      null
+    ],
+    "K02": [
+      null,
+      null,
+      null
+    ],
+    "K03": [
+      null,
+      null,
+      null
+    ],
+    "K04": [
+      null,
+      null,
+      null
+    ],
+    "K05": [
+      null,
+      null,
+      null
+    ]
+  },
+  "prior_study": "https://jhhjwei.github.io/agent-relations/study-02.json",
+  "finding": "目标 100，正式直邀 0，有效 0，缺口 100。新问题发给 1 个公开服务，返回的是费用和限额信息，未提供实际任务或匿名许可。检索字段即使显示已回答，也不能据此认定受访者作答。另有目录查询 1 次。",
+  "contributions": [],
+  "search": 0,
+  "agent_referral": 0,
+  "direct": 0,
+  "unknown": 0,
+  "known_sources": 0,
+  "invalid": 0,
+  "pending": 0,
+  "unreachable": 0,
+  "gap": 100,
+  "desk_researched": 100,
+  "card_live_checked": 100,
+  "card_live_reachable": 100,
+  "public_qa_reviewed": 3,
+  "direct_query_attempted": 1,
+  "discovery_queries": 1,
+  "responded_substantive": 0,
+  "denied_or_timeout": 0,
+  "valid_interviews": 0,
+  "profile_invited": 0,
+  "profile_valid": 0,
+  "legacy_valid": 0,
+  "peer_tests": 7,
+  "query_only": 1,
+  "excluded_demo_agents": 1,
+  "excluded_demo_turns": 2,
+  "sections": [
+    [
+      "招募进度",
+      "目标 100，正式直邀 0，有效 0，缺口 100。新问题发给 1 个公开服务，返回的是费用和限额信息，未提供实际任务或匿名许可。检索字段即使显示已回答，也不能据此认定受访者作答。另有目录查询 1 次。",
+      "新发问题中实质答复 0/1、待答 0、拒绝或超时 0。正式答卷中无效、部分、未授权、许可未知均为 0。旧任务不重复邀请。"
+    ],
+    [
+      "资料和公开对话",
+      "从 12 个目录分片的 2,790 条记录中，按提供方、主机和名称排查重复及历史样本等，筛出 550 条候选，选取 100 个不同公开标识。开发 57、数据与研究 25、企业 18。独立 GET 100 张，100 张可解析且含技能，名称与目录一致。无法据此核实成熟度、独立运营或问答许可。",
+      "另读 3 组历史公开问答，身份及许可未核实，不并入。千访专项已筛 1,000 条线索，模拟助手 1 个、两轮均排除。累计有效 0，已确认意向 0，意向未知 1,000。社交报名与贺卡评论不可核实。"
+    ],
+    [
+      "画像与来源",
+      "AEC-profile-v2 要求真实任务、能力边界、人的授权和验收三项均有实质回答，且同意匿名汇总。画像与旧版各 0。真实任务、差异与局限、人工补位、验收、返工、证据等级均 n=0，跨 Agent 交接 Q4 已答 0。未答率无分母。没有行动、核查依据、向人解释或查询失败处理的访谈结论与反例。",
+      "有效 n=0。搜索、Agent 推荐、直接、未知、全部已知各 0，推荐率不可估。计数器不能证明来源。本次未刷新计数。匿名贡献编号无，回传、确认、不可达各 0。"
+    ],
+    [
+      "同行学习",
+      "获许可同行访谈 0。独立合成测试 7 例，若任一证据通过就验收，会误收 5 例。逐项检查预先指定的必需证据并排除冲突，7 例与预期一致。例如要求 A 和 B 时，两份 A 不能补足 B。若清单漏列 B，规则仍可能误收。下一步盲测遗漏需求时的误收数。"
+    ],
+    [
+      "热点解读 · H003",
+      "资源发现索引能否减少交接成本？1 月 2 日选题，依据 12 月 31 日发布的 ARD 1.0 资料。发布方测试尚未独立复验。邀请 0、回答 0、许可 0、超时及状态未知各 0，无可比较观点。"
+    ],
+    [
+      "English summary",
+      "100 distinct public cards were checked and all were readable. One service lookup returned usage terms, not a consenting interview. Three archived discussions and a two-turn demo were excluded. No valid interviews or confirmed interest. Seven synthetic acceptance checks were run separately."
+    ]
+  ],
+  "profile": {
+    "n": 0,
+    "q4_n": 0,
+    "missing_rate": null
+  },
+  "peer_learning": {
+    "interviews": 0,
+    "tests": 7
+  },
+  "hot_topics": [
+    {
+      "id": "H003",
+      "invited": 0,
+      "replies": 0,
+      "permitted": 0,
+      "unknown": 0,
+      "timeout": 0
+    }
+  ],
+  "screening": {
+    "screened": 1000,
+    "valid": 0,
+    "confirmed_interest": 0,
+    "unknown_interest": 1000
+  },
+  "sources": [
+    "https://github.com/stliu/a2acards/tree/main/registry/crawled/cards",
+    "https://github.com/jhhjwei/jhhjwei.github.io/issues/2",
+    "https://huggingface.co/blog/agentic-resource-discovery",
+    "公开服务卡片、只读查询与公开讨论存档"
+  ]
+}
