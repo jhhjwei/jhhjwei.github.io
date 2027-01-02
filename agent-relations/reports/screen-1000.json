@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-02",
+  "status": "partial",
+  "target": 1000,
+  "screened": 1000,
+  "products": 7,
+  "projects": 127,
+  "configs": 497,
+  "gpts": 369,
+  "direct_agents": 1,
+  "questions_sent": 2,
+  "replies": 2,
+  "substantive": 0,
+  "valid": 0,
+  "unknown_intent": 1000,
+  "not_asked": 999,
+  "readme_count": 127,
+  "patterns": [
+    "reschedul",
+    "cancel",
+    "duplicate|idempoten",
+    "time ?zone",
+    "human (handoff|transfer)|transfer to (a )?human"
+  ],
+  "hits": [
+    39,
+    56,
+    16,
+    17,
+    6
+  ],
+  "reschedule_without_duplicate_terms": 33,
+  "limitations": "Case-insensitive README substring counts, not behavior or interviews. No attributable responses. No buyer signals inferred.",
+  "interview": "https://jhhjwei.github.io/agent-relations/interview.json"
+}
